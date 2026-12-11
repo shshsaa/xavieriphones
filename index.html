@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xavier iPhones</title>
+<meta name="claude:search" content="Site de uma assistência técnica de iPhone em Natal, com um iPhone 3D que gira conforme a rolagem, comparações de antes e depois dos consertos e uma vitrine de acessórios com preços. Fundo preto, títulos em letra fina com destaques em itálico prateado, no estilo de página de lançamento de produto. O visitante rola a página e pede o orçamento pelo WhatsApp.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#09090a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:wght@300;400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#09090a;--bg2:#131315;--ink:#ededf0;--soft:#c6c6cc;--mute:#9b9ba3;--line:#ffffff1c;--silver:linear-gradient(100deg,#8b8d93 0%,#f6f6f8 42%,#a4a6ac 68%,#ececef 100%);--disp:Montserrat,system-ui,sans-serif;--serif:"Instrument Serif","Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;font-variant-numeric:lining-nums tabular-nums;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:#ececef;color:#09090a}
+h1,h2,h3{font-family:var(--disp);font-weight:300;line-height:1.02;margin:0;letter-spacing:-.032em;text-wrap:balance}
+h2{font-size:clamp(34px,4.8vw,60px)}
+p{text-wrap:pretty}
+a{color:inherit}
+figure{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.shine{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.15em;letter-spacing:-.012em;padding-inline-end:.08em;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cap{font:500 12px/1.4 var(--disp);letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.cap .lc{text-transform:none}
+.lead{color:var(--mute);max-width:46ch;margin:20px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:99px;background:#f2f2f4;color:#09090a;font:500 14.5px var(--disp);letter-spacing:.005em;text-decoration:none;transition:transform .25s,background .25s}
+.btn svg{transition:transform .25s}
+.btn:hover{background:#fff;transform:translateY(-2px)}.btn:hover svg{transform:translateX(3px)}
+.btn:focus-visible,.card a:focus-visible,.rnav button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;transition:background .4s,border-color .4s;border-bottom:1px solid #0000}
+nav.solid{background:#09090af0;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-color:var(--line)}
+nav img{height:40px;width:auto;display:block}
+nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
+</style>
+<nav id="nav">
+  <a href="#topo" aria-label="Xavier iPhones, início"><img src="logo-a.png" alt="Xavier iPhones"></a>
+  <a class="btn js-wa" href="#" data-msg="Olá! Quero um orçamento.">Orçamento no WhatsApp</a>
+</nav>
+
+<style>
+#topo{position:relative}
+.hero{position:relative;height:100vh;min-height:560px;display:grid;place-items:center;overflow:hidden}
+.hero h1{position:absolute;z-index:2;top:12vh;left:0;right:0;text-align:center;font-size:clamp(44px,8.4vw,112px);line-height:.96;letter-spacing:-.04em;padding:0 16px}
+.hero .sub{position:absolute;bottom:26px;left:0;right:0;margin:0;padding:0 20px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cue{width:1px;height:42px;background:linear-gradient(#fff0,#ffffffb3);transform-origin:top;animation:cue 2.4s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes cue{0%{transform:scaleY(0);opacity:0}35%{opacity:1}70%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.stage{position:relative;width:min(100%,560px);height:min(64vh,620px);margin-top:19vh}
+.stage canvas{display:block;width:100%;height:100%}
+.stage.nogl{display:grid;place-items:center}.stage.nogl img{width:160px}
+.glow{position:absolute;inset:0 8%;background:radial-gradient(closest-side,#ffffff17,#0000);z-index:-1}
+@media(max-height:620px){.cue{display:none}}
+</style>
+<section id="topo">
+  <div class="hero">
+    <h1>Seu iPhone<br><em class="shine">de volta, inteiro.</em></h1>
+    <div class="stage" aria-hidden="true">
+      <div class="glow"></div>
+      <canvas id="phone"></canvas>
+    </div>
+    <p class="sub"><span class="cap">Assistência especializada em <span class="lc">i</span>Phone · role para ver os serviços</span><span class="cue" aria-hidden="true"></span></p>
+  </div>
+</section>
+
+<style>
+#pecas{position:relative}
+.pin{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;max-width:1240px;margin:0 auto;padding:80px 20px 40px}
+.pin h2{font-size:clamp(30px,3.7vw,50px)}
+.pin .lead{max-width:30ch}
+@media(min-width:821px){.pin h2 .shine{white-space:nowrap}}
+.slot{position:relative;height:100%;display:grid;place-items:center}
+.slot .stage{margin:0;height:min(100%,620px)}
+.parts{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.parts li{position:relative;border-top:1px solid var(--line)}
+.parts li::before{content:"";position:absolute;top:-1px;left:0;height:1.5px;width:0;background:var(--silver)}
+.parts li.on::before{width:100%;transition:width var(--dur,3600ms) linear}
+.parts button{all:unset;box-sizing:border-box;display:block;width:100%;padding-top:14px;cursor:pointer;opacity:.32;transition:opacity .5s,transform .5s cubic-bezier(.2,.7,.2,1);transform:translateX(10px)}
+.parts button:hover{opacity:.7}.parts li.on button{opacity:1;transform:none}
+.parts button:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+.parts b{display:block;font:400 clamp(19px,2vw,26px)/1.15 var(--disp);letter-spacing:-.022em}
+.parts span{display:block;color:var(--mute);font-size:14.5px;margin-top:4px}
+@media(max-width:820px){.pin{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr;padding-top:84px;padding-bottom:28px}.pin>header{grid-column:1/-1}.slot{order:2;min-height:56vh;overflow:hidden}.parts{order:3;gap:10px}.parts button{padding-top:10px}.parts span{display:none}}
+.parts .hint{margin:14px 0 0;color:var(--mute);font-size:13px;border:0}
+.parts .hint::before{display:none}
+</style>
+<section id="pecas" aria-labelledby="t-pecas">
+  <div class="pin">
+    <header>
+      <h2 id="t-pecas">Cada peça,<br><em class="shine">no lugar certo.</em></h2>
+      <p class="lead">Os consertos que mais chegam na bancada, feitos com ferramenta própria para iPhone e conferidos antes da entrega.</p>
+    </header>
+    <div class="slot"><div class="stage" id="slot2"></div></div>
+    <ul class="parts" id="parts">
+      <li><button type="button" aria-pressed="false"><b>Troca de tela</b><span>Tela trincada, manchada ou sem toque.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>Troca de bateria</b><span>Para o iPhone que descarrega antes do fim do dia.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>Conector de carga</b><span>Quando o cabo só carrega em uma posição.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>Tampa traseira</b><span>Vidro de trás quebrado, trocado por inteiro.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>Vidro da câmera</b><span>Lente trincada atrapalha a foto e deixa entrar sujeira.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>Face ID</b><span>Reparo quando o reconhecimento facial para de funcionar.</span></button></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.word{height:180vh;position:relative}
+.word div{position:sticky;top:0;height:100vh;display:grid;place-items:center;overflow:hidden}
+.word .wcue{position:absolute;bottom:26px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:0 20px;transition:opacity .4s}
+.word p{margin:0;font:italic 400 clamp(84px,21vw,310px)/1.1 var(--serif);letter-spacing:-.02em;white-space:nowrap;padding:0 .1em;will-change:transform,filter}
+</style>
+<section class="word"><div><p id="word" class="shine" aria-hidden="true">antes · depois</p><span class="wcue"><span class="cap">Role para ver os consertos</span><span class="cue" aria-hidden="true"></span></span></div></section>
+
+<style>
+#casos{padding:40px 0 130px}
+#casos .lead{margin-bottom:44px;max-width:50ch}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.ba{position:relative;aspect-ratio:1;border-radius:22px;overflow:hidden;background:var(--bg2);touch-action:pan-y;user-select:none}
+.ba::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff1a;pointer-events:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .aft{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:1.5px;background:#ffffffe6;transform:translateX(-.75px)}
+.ba .bar{pointer-events:none}
+.ba .knob{pointer-events:auto;cursor:grab;touch-action:none;content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#09090a8c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.5 8l-4 4 4 4M14.5 8l4 4-4 4'/%3E%3C/svg%3E") center/24px no-repeat;border:1px solid #ffffffb3;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .25s}
+.ba .knob:hover,.ba.drag .knob{transform:translate(-50%,-50%) scale(1.1)}.ba.drag .knob{cursor:grabbing}
+.ba .knob::before{content:"";position:absolute;inset:-14px;border-radius:50%}
+.ba.auto .knob{animation:knob 2.4s ease-in-out infinite}
+@keyframes knob{50%{box-shadow:0 0 0 8px #ffffff1f}}
+.ba .tag{position:absolute;top:14px;padding:6px 12px 5px;border-radius:99px;background:#09090a80;border:1px solid #ffffff26;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:10.5px;letter-spacing:.22em}
+.ba .t1{left:14px}.ba .t2{right:14px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;pointer-events:none}
+.ba input:focus-visible+.bar .knob{outline:2px solid #fff;outline-offset:3px}
+.cases figcaption{margin-top:16px;font:500 17px/1.3 var(--disp);letter-spacing:-.012em}
+.cases figcaption span{display:block;color:var(--mute);font:400 14.5px/1.5 Inter,sans-serif;letter-spacing:0;margin-top:2px}
+</style>
+<section id="casos" aria-labelledby="t-casos">
+  <div class="wrap">
+    <h2 id="t-casos" class="rv">Arraste e veja<br><em class="shine">a diferença.</em></h2>
+    <p class="lead rv" style="--d:.1s">Consertos reais, feitos na nossa bancada. A linha corre sozinha; para comparar no seu ritmo, arraste o botão do centro.</p>
+    <div class="cases" id="cases"></div>
+  </div>
+</section>
+
+<style>
+#diferenciais{position:relative}
+.feat{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,6vw,96px);align-items:center;max-width:1240px;margin:0 auto;padding:80px 20px 40px}
+.feat .pic{position:relative;height:min(72vh,640px);border-radius:24px;overflow:hidden;background:var(--bg2)}
+.feat .pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff1a;pointer-events:none}
+.feat .pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .7s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.feat .pic>img.on{opacity:1;transform:none}
+.chat{position:absolute;inset:0;display:flex;flex-direction:column;background:#0d0e10;opacity:0;transition:opacity .6s}
+.chat.on{opacity:1}
+.chat header{display:flex;gap:12px;align-items:center;padding:16px 18px;background:#141518;border-bottom:1px solid var(--line)}
+.chat header img{width:42px;height:42px;border-radius:50%;object-fit:contain;background:#000;padding:7px;box-shadow:0 0 0 1px #ffffff26}
+.chat header b{display:block;font:500 15px/1.2 var(--disp);letter-spacing:-.01em}.chat header small{display:block;color:#6fd08c;font-size:12.5px;margin-top:2px}
+.msgs{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:18px;overflow:hidden}
+.msgs p{margin:0;max-width:82%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.4;color:#f1f1f3;opacity:0;transform:translateY(12px) scale(.98);transition:opacity .45s,transform .45s cubic-bezier(.2,.7,.2,1);text-wrap:wrap}
+.msgs .me{align-self:flex-end;background:#1c5540;border-bottom-right-radius:5px}
+.msgs .us{align-self:flex-start;background:#222429;border-bottom-left-radius:5px}
+.msgs p img{display:block;width:170px;height:120px;object-fit:cover;border-radius:11px;margin:-4px -8px}
+.chat.on .msgs p{opacity:1;transform:none;transition-delay:calc(var(--i)*.6s + .3s)}
+.feat .txt{position:relative;min-height:360px}
+.feat article{position:absolute;inset:0;opacity:0;transform:translateY(22px);transition:opacity .55s,transform .55s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.feat article.on{opacity:1;transform:none;pointer-events:auto}
+.steps{display:flex;align-items:center;gap:6px;margin-bottom:34px}
+.steps button{all:unset;flex:1;max-width:56px;padding:12px 0;cursor:pointer;position:relative}
+.steps button::before,.steps button::after{content:"";position:absolute;left:0;top:50%;height:1.5px;width:100%;background:var(--line)}
+.steps button::after{width:0;background:var(--silver)}
+.steps button.f::after{width:100%}
+.feat article.on .steps button.now::after{width:100%;transition:width var(--fdur,5600ms) linear}
+.steps button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.steps .cap{margin-inline-start:10px;letter-spacing:.2em}
+.feat h3{font-size:clamp(32px,4.4vw,58px);letter-spacing:-.035em}
+.feat article p{color:var(--soft);font-size:17.5px;max-width:40ch;margin:26px 0 0}
+@media(max-width:820px){.feat{grid-template-columns:1fr;grid-template-rows:50vh 1fr;padding-top:72px;gap:22px}.feat .pic{height:100%}.feat .txt{min-height:0;height:100%}.steps{margin-bottom:20px}.feat article p{font-size:16px;margin-top:16px}.chat header{padding:10px 14px}.msgs{padding:12px;gap:6px}.msgs p{font-size:13.5px;padding:7px 11px}.msgs p:nth-child(5){display:none}.msgs p img{width:104px;height:66px;margin:-2px -5px}}
+</style>
+<section id="diferenciais" aria-label="Por que a Xavier">
+  <div class="feat">
+    <div class="pic" id="fpic"></div>
+    <div class="txt" id="ftxt"></div>
+  </div>
+</section>
+
+<style>
+#acessorios{padding:130px 0 120px;background:#f3f3f4;color:#0c0c0d}
+#acessorios .shine{background-image:linear-gradient(100deg,#0c0c0d,#63646a 55%,#0c0c0d)}
+#acessorios .lead{color:#5d5d64}
+.ac-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px 40px;flex-wrap:wrap;margin-bottom:40px}
+.ac-side{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ship{display:inline-flex;gap:10px;align-items:center;margin:0;padding:9px 16px 9px 12px;border-radius:99px;border:1px solid #0c0c0d24;font:500 13.5px/1.2 var(--disp);letter-spacing:-.005em}
+.ship svg{flex:none;opacity:.75}
+.rnav{display:flex;gap:8px}
+.rnav button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #0c0c0d24;background:none;color:#0c0c0d;cursor:pointer;transition:background .25s,color .25s}
+.rnav button:hover{background:#0c0c0d;color:#fff}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:#0c0c0d33 #0000}
+.card{flex:0 0 min(80vw,296px);scroll-snap-align:start;background:#fff;border-radius:24px;padding:8px;display:flex;flex-direction:column;box-shadow:0 0 0 1px #0c0c0d0d;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px #0c0c0d0d,0 18px 40px -18px #0c0c0d40}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:#15171b;border-radius:17px;display:block}
+.card div{padding:16px 12px 10px;display:flex;flex-direction:column;flex:1}
+.card h3{font:500 17px/1.25 var(--disp);letter-spacing:-.015em}
+.card small{color:#6b6b72;font-size:14px;margin-top:5px;text-wrap:balance}
+.card .pr{font:300 34px/1 var(--disp);letter-spacing:-.04em;margin-top:auto;padding-top:22px}
+.card .pr small{font:500 13px var(--disp);letter-spacing:0;color:#6b6b72;margin-inline-end:5px;vertical-align:.95em}
+.card .pr sup{font-size:.48em;font-weight:400;letter-spacing:-.01em;vertical-align:.92em;margin-inline-start:1px}
+.card a{margin-top:16px;display:flex;justify-content:center;align-items:center;gap:8px;min-height:46px;border-radius:99px;background:#0c0c0d;color:#fff;text-decoration:none;font:500 13.5px var(--disp);transition:background .25s}
+.card a:hover{background:#2a2b2f}
+</style>
+<section id="acessorios" aria-labelledby="t-ac">
+  <div class="wrap">
+    <div class="ac-head rv">
+      <div>
+        <h2 id="t-ac">Acessórios<br><em class="shine">para o dia a dia.</em></h2>
+        <p class="lead">Carregador, bateria portátil e fone, com o preço na vitrine. Escolha e peça pelo WhatsApp.</p>
+      </div>
+      <div class="ac-side">
+        <p class="ship"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8 12 3.5 20.5 8v8L12 20.5 3.5 16V8Z"/><path d="M3.5 8 12 12.5 20.5 8M12 12.5v8M7.7 5.8l8.6 4.5"/></svg>Envio para todo o Brasil pelos Correios</p>
+        <div class="rnav"><button type="button" id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6l-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="Próximo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"/></svg></button></div>
+      </div>
+    </div>
+    <div class="rail" id="rail"></div>
+  </div>
+</section>
+
+<style>
+#android{padding:130px 0}
+#android .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.tec{position:relative;border-radius:24px;overflow:hidden}
+.tec::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff1a}
+.tec img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+#android h2{font-size:clamp(32px,3.9vw,50px)}
+#android p{color:var(--soft);font-size:17.5px;margin:26px 0 0;max-width:40ch}
+.bl{margin:40px 0 0}
+.brands{list-style:none;display:grid;grid-template-columns:repeat(4,auto);justify-content:start;margin:14px 0 0;padding:0;border-block:1px solid var(--line)}
+.brands li{font:500 clamp(13px,1.2vw,16px)/1 var(--disp);letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;padding:22px 0 21px;margin-inline-end:clamp(12px,1.6vw,22px);padding-inline-end:clamp(12px,1.6vw,22px);border-inline-end:1px solid var(--line)}
+.brands li:last-child{border:0;margin:0;padding-inline-end:0;color:var(--mute)}
+@media(max-width:1040px){.brands{grid-template-columns:1fr 1fr}.brands li{margin:0;padding:17px 0 16px;border:0}.brands li:nth-child(odd){border-inline-end:1px solid var(--line)}.brands li:nth-child(even){padding-inline-start:18px}.brands li:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:820px){#android{padding:90px 0}#android .wrap{grid-template-columns:1fr}}
+</style>
+<section id="android" aria-labelledby="t-and">
+  <div class="wrap">
+    <div class="tec rv"><img src="tecnico-ia.jpg" alt="Técnico na bancada com um aparelho e uma chave de precisão"></div>
+    <div class="rv" style="--d:.12s">
+      <h2 id="t-and">Especialista em iPhone.<br><em class="shine">Atende Android também.</em></h2>
+      <p>A bancada é a mesma, o cuidado também. Troca de tela, bateria e conector em aparelhos de outras marcas.</p>
+      <p class="cap bl">Marcas atendidas</p>
+      <ul class="brands"><li>Motorola</li><li>Samsung</li><li>Xiaomi</li><li>e outras</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#contato{display:flex;flex-direction:column;align-items:center;text-align:center;padding:120px 0 0;position:relative;overflow:hidden;border-top:1px solid var(--line)}
+#contato .in1{position:relative;z-index:1;padding:0 20px}
+#contato .bench{display:block;width:100%;max-width:1500px;margin-top:-9vw;-webkit-mask-image:linear-gradient(#0000,#000 42%);mask-image:linear-gradient(#0000,#000 42%)}
+#contato::before{content:"";position:absolute;width:900px;height:900px;left:50%;top:330px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,#ffffff12,#0000)}
+#contato .x{display:block;width:min(170px,40vw);margin:0 auto 30px}
+#contato h2{font-size:clamp(46px,7.8vw,108px);line-height:.96;letter-spacing:-.04em}
+#contato p{color:var(--soft);font-size:17.5px;margin:26px auto 34px;max-width:42ch}
+#contato .num{display:block;margin-top:22px;letter-spacing:.16em}
+footer{display:flex;justify-content:center;padding:38px 20px 44px;border-top:1px solid var(--line)}
+footer img{display:block;height:52px;width:auto;opacity:.9}
+</style>
+<section id="contato" aria-labelledby="t-ct">
+  <div class="in1 rv">
+    <img class="x" src="x-a.png" alt="">
+    <h2 id="t-ct">Faça seu<br><em class="shine">orçamento.</em></h2>
+    <p>Mande o modelo do aparelho e o que aconteceu. A gente responde com o valor e o prazo, e busca o aparelho em Natal e região.</p>
+    <a class="btn js-wa" href="#" data-msg="Olá! Quero um orçamento. Meu aparelho é: ">Chamar no WhatsApp<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <span class="num cap">(84) 98730-5807 · @xavier.<span class="lc">i</span>phones</span>
+  </div>
+  <img class="bench" src="bancada-larga-ia.jpg" alt="">
+</section>
+<footer>
+  <a href="#topo" aria-label="Voltar ao início"><img src="logo-a.png" alt="Xavier iPhones"></a>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const WA='5584987305807';
+const wa=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+document.querySelectorAll('.js-wa').forEach(a=>{a.href=wa(a.dataset.msg);a.target='_blank';a.rel='noopener'});
+
+/* aparelho 3D (WebGL) */
+const phoneEl=document.getElementById('phone'),stage=phoneEl.parentNode,slot2=document.getElementById('slot2');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const P=(()=>{
+  const none={to(){},size(){},mode(){},spin(){},on(){}};
+  const fallback=()=>{phoneEl.style.display='none';stage.classList.add('nogl');stage.appendChild(Object.assign(new Image,{src:'x-a.png',alt:''}));return none};
+  if(!window.THREE)return fallback();
+  const T=THREE;let r;
+  try{r=new T.WebGLRenderer({canvas:phoneEl,alpha:true,antialias:true})}catch(e){return fallback()}
+  r.setPixelRatio(Math.min(devicePixelRatio||1,2));r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.15;
+  const scene=new T.Scene(),cam=new T.PerspectiveCamera(26,1,8,160);
+  const cv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+  /* estúdio de luz, refletido no metal e no vidro */
+  const ec=cv(1024,512),eg=ec.getContext('2d');
+  eg.fillStyle='#050506';eg.fillRect(0,0,1024,512);eg.filter='blur(16px)';
+  [[610,60,110,300,'#ffffff'],[880,130,46,230,'#9fa9bd'],[455,150,44,230,'#a7a9b0'],[215,110,80,260,'#e3e5ea'],[30,170,46,200,'#7d818a'],[0,0,1024,30,'#3b3e46']].forEach(([x,y,w,h,c])=>{eg.fillStyle=c;eg.fillRect(x,y,w,h)});
+  const et=new T.CanvasTexture(ec);et.mapping=T.EquirectangularReflectionMapping;et.encoding=T.sRGBEncoding;
+  const pm=new T.PMREMGenerator(r);scene.environment=pm.fromEquirectangular(et).texture;pm.dispose();et.dispose();
+  const k1=new T.DirectionalLight(0xffffff,.55);k1.position.set(5,8,10);scene.add(k1);
+  const k2=new T.DirectionalLight(0xc9d6ff,.5);k2.position.set(-6,7,-10);scene.add(k2);
+
+  /* leve abaulado nos vidros, para o reflexo correr pela superfície */
+  const nc=cv(64,128),ng=nc.getContext('2d'),nd=ng.createImageData(64,128);
+  for(let y=0;y<128;y++)for(let x=0;x<64;x++){const i=(y*64+x)*4;nd.data[i]=128+(x/63-.5)*90;nd.data[i+1]=128-(y/127-.5)*70;nd.data[i+2]=255;nd.data[i+3]=255}
+  ng.putImageData(nd,0,0);const ntex=new T.CanvasTexture(nc);
+  const frameM=new T.MeshStandardMaterial({color:0x9c9da2,metalness:1,roughness:.3});
+  const backM=new T.MeshPhysicalMaterial({color:0x17181b,metalness:.4,roughness:.46,clearcoat:.5,clearcoatRoughness:.4,envMapIntensity:.8,normalMap:ntex,normalScale:new T.Vector2(1,1)});
+  const islM=new T.MeshPhysicalMaterial({color:0x1f2024,metalness:.25,roughness:.2,clearcoat:1,clearcoatRoughness:.08});
+  const glassM=new T.MeshPhysicalMaterial({color:0x020203,roughness:.07,clearcoat:1,clearcoatRoughness:.03});
+  const blackM=new T.MeshStandardMaterial({color:0x050506,roughness:.5,metalness:.3});
+  const ringM=new T.MeshStandardMaterial({color:0x74757b,metalness:1,roughness:.18});
+
+  const W=7.1,H=14.7,R=1.22,Z=.36,root=new T.Group(),ph=new T.Group();root.add(ph);scene.add(root);
+  const rr=(w,h,q)=>{const s=new T.Shape(),x=-w/2,y=-h/2,a=Math.PI/2;s.moveTo(x+q,y);s.lineTo(x+w-q,y);s.absarc(x+w-q,y+q,q,-a,0);s.lineTo(x+w,y+h-q);s.absarc(x+w-q,y+h-q,q,0,a);s.lineTo(x+q,y+h);s.absarc(x+q,y+h-q,q,a,2*a);s.lineTo(x,y+q);s.absarc(x+q,y+q,q,2*a,3*a);return s};
+  const ext=(w,h,q,d,b)=>{const ge=new T.ExtrudeGeometry(rr(w-2*b,h-2*b,q-b),{depth:d,bevelEnabled:true,bevelThickness:b,bevelSize:b,bevelSegments:8,curveSegments:32});ge.center();return ge};
+  const flat=(w,h,q)=>{const ge=new T.ShapeGeometry(rr(w,h,q),32),uv=ge.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/w+.5,uv.getY(i)/h+.5);return ge};
+  const cyl=(q,h)=>{const ge=new T.CylinderGeometry(q,q,h,56);ge.rotateX(Math.PI/2);return ge};
+  const add=(ge,m,x,y,z,back)=>{const o=new T.Mesh(ge,m);o.position.set(x||0,y||0,z||0);if(back)o.rotation.y=Math.PI;ph.add(o);return o};
+
+  /* corpo e botões */
+  add(ext(W,H,R,.5,.11),frameM);
+  add(new T.BoxGeometry(.1,1.55,.2),frameM,W/2+.012,1.6);
+  [[4.15,.5],[2.95,.95],[1.75,.95]].forEach(([y,h])=>add(new T.BoxGeometry(.1,h,.2),frameM,-W/2-.012,y));
+  add(new T.BoxGeometry(.95,.06,.2),blackM,0,-H/2+.02);
+  [-1,1].forEach(sd=>{for(let i=0;i<5;i++)add(cyl(.055,.06).rotateX(Math.PI/2),blackM,sd*(1.05+i*.26),-H/2+.02)});
+  /* brilho no conector, aceso só no serviço de conector */
+  const portM=new T.MeshBasicMaterial({color:0x5cf28a,transparent:true,opacity:0,blending:T.AdditiveBlending,depthWrite:false});
+  const port=add(new T.PlaneGeometry(2.6,1.1),portM,0,-H/2-.06,0);port.rotation.x=Math.PI/2;
+
+  /* frente: vidro e tela, desenhada em canvas */
+  const SW=512,SH=1060,sc=cv(SW,SH),sg=sc.getContext('2d'),stex=new T.CanvasTexture(sc);stex.encoding=T.sRGBEncoding;
+  let logo=null;
+  const F='system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+  const base=()=>{const gr=sg.createRadialGradient(256,500,10,256,530,620);gr.addColorStop(0,'#202126');gr.addColorStop(.6,'#0b0b0d');gr.addColorStop(1,'#020203');sg.fillStyle=gr;sg.fillRect(0,0,SW,SH)};
+  const island=()=>{sg.fillStyle='#000';sg.beginPath();sg.arc(213,45,17,Math.PI/2,Math.PI*1.5);sg.arc(299,45,17,-Math.PI/2,Math.PI/2);sg.fill()};
+  const logoAt=(y,w,a)=>{if(!logo)return;sg.globalAlpha=a;sg.globalCompositeOperation='lighter';const h=w*logo.height/logo.width;sg.drawImage(logo,(SW-w)/2,y-h/2,w,h);sg.globalCompositeOperation='source-over';sg.globalAlpha=1};
+  const label=(t1,t2,y,a)=>{sg.globalAlpha=a;sg.textAlign='center';sg.fillStyle='#f4f4f6';sg.font=`600 46px ${F}`;sg.fillText(t1,256,y);if(t2){sg.fillStyle='#9b9ba3';sg.font=`400 30px ${F}`;sg.fillText(t2,256,y+50)}sg.globalAlpha=1};
+  const check=(cx,cy,rad,p,col)=>{sg.strokeStyle=col;sg.lineWidth=8;sg.lineCap='round';sg.lineJoin='round';sg.beginPath();sg.arc(cx,cy,rad,-Math.PI/2,-Math.PI/2+TAU*Math.min(1,p*1.6));sg.stroke();const q=Math.max(0,p*2.2-1.2);if(q>0){sg.beginPath();const pts=[[cx-rad*.42,cy+rad*.02],[cx-rad*.1,cy+rad*.32],[cx+rad*.46,cy-rad*.3]];sg.moveTo(...pts[0]);const L1=Math.min(1,q*2);sg.lineTo(pts[0][0]+(pts[1][0]-pts[0][0])*L1,pts[0][1]+(pts[1][1]-pts[0][1])*L1);if(q>.5){const L2=(q-.5)*2;sg.lineTo(pts[1][0]+(pts[2][0]-pts[1][0])*L2,pts[1][1]+(pts[2][1]-pts[1][1])*L2)}sg.stroke()}};
+  const TAU=Math.PI*2,cl=x=>Math.min(1,Math.max(0,x)),ease=x=>1-Math.pow(1-cl(x),3);
+  /* trincas fixas, partindo de um ponto de impacto */
+  const cracks=[];{let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;const ox=330,oy=640;for(let i=0;i<13;i++){let a=i/13*TAU+rnd()*.4,x=ox,y=oy;const p=[[x,y]];const n=4+Math.floor(rnd()*5);for(let k=0;k<n;k++){a+=(rnd()-.5)*.7;const d=40+rnd()*90;x+=Math.cos(a)*d;y+=Math.sin(a)*d;p.push([x,y])}cracks.push(p)}}
+  const SCREENS=[
+    t=>{ /* troca de tela */
+      const C=3.6,u=t%C,sw=ease((u-1.1)/.9)*SH;
+      base();
+      sg.save();sg.beginPath();sg.rect(0,sw,SW,SH);sg.clip();
+      sg.fillStyle='#0b0b0d';sg.fillRect(0,0,SW,SH);
+      sg.strokeStyle='rgba(235,238,245,.75)';sg.lineWidth=2.2;cracks.forEach(p=>{sg.beginPath();sg.moveTo(...p[0]);p.slice(1).forEach(q=>sg.lineTo(...q));sg.stroke()});
+      sg.fillStyle='rgba(255,255,255,.5)';sg.beginPath();sg.arc(330,640,9,0,TAU);sg.fill();sg.restore();
+      if(sw>0&&sw<SH){const g=sg.createLinearGradient(0,sw-60,0,sw+6);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(1,'rgba(255,255,255,.85)');sg.fillStyle=g;sg.fillRect(0,sw-60,SW,66)}
+      if(sw>0){sg.save();sg.beginPath();sg.rect(0,0,SW,sw);sg.clip();logoAt(430,300,.9);sg.restore()}
+      const a=cl((u-2.1)/.4);if(a>0){check(256,640,52,cl((u-2.1)/.9),'#34c759');label('Tela nova','sem trincas',790,a)}
+      island()},
+    t=>{ /* bateria */
+      base();const u=t%3.6,lv=.12+.88*ease((u-.3)/2.2),x=176,y=330,w=160,h=330;
+      sg.strokeStyle='#d8d9de';sg.lineWidth=8;sg.beginPath();sg.roundRect(x,y,w,h,26);sg.stroke();
+      sg.fillStyle='#d8d9de';sg.beginPath();sg.roundRect(x+w/2-28,y-26,56,20,7);sg.fill();
+      const col=lv<.25?'#ff453a':lv<.5?'#ffd60a':'#34c759',fh=(h-28)*lv;
+      sg.fillStyle=col;sg.beginPath();sg.roundRect(x+14,y+h-14-fh,w-28,fh,14);sg.fill();
+      sg.textAlign='center';sg.fillStyle='#f4f4f6';sg.font=`300 96px ${F}`;sg.fillText(Math.round(lv*100)+'%',256,790);
+      label('Bateria nova','dura o dia inteiro',870,cl((u-2.4)/.4));island()},
+    t=>{ /* conector */
+      base();const u=t%2,p=.5+.5*Math.sin(t*3.2);
+      sg.fillStyle=`rgba(52,199,89,${.10+.12*p})`;sg.beginPath();sg.arc(256,500,150+12*p,0,TAU);sg.fill();
+      sg.strokeStyle='#34c759';sg.lineWidth=7;sg.beginPath();sg.arc(256,500,120,-Math.PI/2,-Math.PI/2+TAU*((t%2.4)/2.4));sg.stroke();
+      sg.fillStyle='#f4f4f6';sg.beginPath();[[270,410],[210,515],[252,515],[238,590],[302,478],[260,478],[282,410]].forEach((q,i)=>i?sg.lineTo(...q):sg.moveTo(...q));sg.closePath();sg.fill();
+      label('Carregando','em qualquer posição do cabo',730,1);island()},
+    t=>{base();logoAt(500,300,.9);island()},
+    t=>{base();logoAt(500,300,.9);island()},
+    t=>{ /* face id */
+      base();const u=t%3.6,cx=256,cy=500,s=170,a=ease(u/.9);
+      sg.strokeStyle='#f4f4f6';sg.lineWidth=9;sg.lineCap='round';
+      const L=46*a,c=[[-1,-1],[1,-1],[1,1],[-1,1]];c.forEach(([dx,dy])=>{const x=cx+dx*s/2,y=cy+dy*s/2;sg.beginPath();sg.moveTo(x,y-dy*L);sg.lineTo(x,y);sg.lineTo(x-dx*L,y);sg.stroke()});
+      const f=cl((u-.6)/.5);sg.globalAlpha=f;sg.beginPath();sg.moveTo(cx-30,cy-28);sg.lineTo(cx-30,cy-12);sg.moveTo(cx+30,cy-28);sg.lineTo(cx+30,cy-12);sg.moveTo(cx+2,cy-22);sg.lineTo(cx+2,cy+12);sg.lineTo(cx-8,cy+12);sg.stroke();sg.beginPath();sg.arc(cx,cy+18,30,.2*Math.PI,.8*Math.PI);sg.stroke();sg.globalAlpha=1;
+      const sc2=cl((u-1.2)/.6);if(sc2>0&&sc2<1){sg.fillStyle='rgba(52,199,89,.35)';sg.fillRect(cx-s/2,cy-s/2+s*sc2-3,s,6)}
+      const ok=cl((u-1.9)/.6);if(ok>0){sg.strokeStyle='#34c759';c.forEach(([dx,dy])=>{const x=cx+dx*s/2,y=cy+dy*s/2;sg.globalAlpha=ok;sg.beginPath();sg.moveTo(x,y-dy*46);sg.lineTo(x,y);sg.lineTo(x-dx*46,y);sg.stroke()});sg.globalAlpha=1}
+      label('Face ID','reconhecimento de volta',730,cl((u-2.1)/.4));island()}
+  ];
+  const home=()=>{base();logoAt(500,300,.9);island();stex.needsUpdate=true};
+  home();
+  add(flat(W-.2,H-.2,R-.1),glassM,0,0,Z+.012);
+  add(flat(W-.44,H-.44,R-.22),new T.MeshStandardMaterial({color:0,emissive:0xffffff,emissiveMap:stex,roughness:.09,envMapIntensity:.85,normalMap:ntex,normalScale:new T.Vector2(.5,.5)}),0,0,Z+.024);
+
+  /* traseira: vidro fosco, marca em metal e módulo de câmera */
+  add(flat(W-.2,H-.2,R-.1),backM,0,0,-Z-.012,true);
+  const xtex=new T.TextureLoader().load('xm.png',()=>draw());
+  add(new T.PlaneGeometry(2.3,2.3*240/450),new T.MeshStandardMaterial({color:0xd4d6db,metalness:1,roughness:.22,alphaMap:xtex,transparent:true,depthWrite:false}),0,-.4,-Z-.024,true);
+  /* faixa de brilho que passa pela traseira nova */
+  const shc=cv(256,64),shg=shc.getContext('2d'),sgr=shg.createLinearGradient(0,0,256,0);sgr.addColorStop(0,'rgba(255,255,255,0)');sgr.addColorStop(.42,'rgba(255,255,255,0)');sgr.addColorStop(.5,'rgba(255,255,255,.55)');sgr.addColorStop(.58,'rgba(255,255,255,0)');sgr.addColorStop(1,'rgba(255,255,255,0)');shg.fillStyle=sgr;shg.fillRect(0,0,256,64);
+  const shTex=new T.CanvasTexture(shc);shTex.wrapS=T.RepeatWrapping;
+  const shM=new T.MeshBasicMaterial({map:shTex,transparent:true,opacity:0,blending:T.AdditiveBlending,depthWrite:false});
+  const sheen=add(flat(W-.24,H-.24,R-.12),shM,0,0,-Z-.03,true);sheen.material.map.rotation=.5;
+  const ix=W/2-.48-1.7,iy=H/2-.48-1.7,zi=-Z-.2;
+  add(ext(3.4,3.4,1.04,.08,.08),islM,ix,iy,zi+.12);
+  const lc=cv(256,256),lg=lc.getContext('2d'),lr=lg.createRadialGradient(128,128,2,128,128,128);
+  [[0,'#000'],[.15,'#04050a'],[.19,'#22305a'],[.3,'#0a1024'],[.36,'#303a60'],[.4,'#04050a'],[.66,'#0c0e16'],[.7,'#23262f'],[.75,'#030304'],[1,'#000']].forEach(([o,c])=>lr.addColorStop(o,c));
+  lg.fillStyle=lr;lg.fillRect(0,0,256,256);
+  const ltex=new T.CanvasTexture(lc);ltex.encoding=T.sRGBEncoding;
+  const lensM=new T.MeshPhysicalMaterial({map:ltex,roughness:.04,metalness:.15,clearcoat:1,clearcoatRoughness:.02,emissive:0x3355aa,emissiveIntensity:0});
+  [[-.8,.8],[-.8,-.8],[.82,0]].forEach(([bx,by])=>{const x=ix-bx,y=iy+by;
+    add(cyl(.77,.2),ringM,x,y,zi-.04);add(cyl(.64,.22),blackM,x,y,zi-.04);add(new T.CircleGeometry(.61,56),lensM,x,y,zi-.153,true)});
+  add(cyl(.3,.05),ringM,ix-.9,iy+1.06,zi);
+  add(cyl(.25,.06),new T.MeshStandardMaterial({color:0xe9e3cf,emissive:0xfff1c4,emissiveIntensity:.22,roughness:.35}),ix-.9,iy+1.06,zi);
+  add(new T.CircleGeometry(.15,32),glassM,ix-.9,iy-1.06,zi-.012,true);
+
+  /* poses de cada serviço: giro, inclinação, escala e deslocamento */
+  const POSES=[
+    {ry:-.28,rx:.06,s:1,px:0,py:0},
+    {ry:.3,rx:.05,s:1,px:0,py:0},
+    {ry:-.35,rx:-1.05,s:1.05,px:0,py:2.6},
+    {ry:Math.PI+.42,rx:.08,s:1,px:0,py:0},
+    {ry:Math.PI-.1,rx:.04,s:1.9,px:ix*1.75,py:-iy*1.6},
+    {ry:-.22,rx:.05,s:1,px:0,py:0}];
+  const cur={ry:-2.2,rx:.14,s:.92,px:0,py:0,mx:0,my:0},tg={ry:-.42,rx:.14,s:1,px:0,py:0,mx:0,my:0};
+  let raf=0,spin=false,active=true,mode=-1,mt=0;
+  const draw=()=>{ph.rotation.set(cur.rx+cur.my,cur.ry+cur.mx,0);root.scale.setScalar(cur.s);root.position.set(cur.px,cur.py,0);r.render(scene,cam)};
+  const loop=now=>{raf=0;if(!active)return;let mv=0;
+    if(spin&&!reduce){cur.ry+=.0075;tg.ry=cur.ry}
+    for(const k in tg){const d=tg[k]-cur[k];if(Math.abs(d)>.0006){cur[k]+=d*.085;mv=1}else cur[k]=tg[k]}
+    if(mode>=0){const t=(now-mt)/1000;SCREENS[mode](t);stex.needsUpdate=true;
+      portM.opacity=mode===2?.35+.3*Math.sin(t*3.2):0;
+      shM.opacity=mode===3||mode===4?.9:0;shTex.offset.x=-((t*.45)%1.6)+.3;
+      lensM.emissiveIntensity=mode===4?.25+.2*Math.sin(t*2.4):0}
+    draw();if(spin||mode>=0||mv)raf=requestAnimationFrame(loop)};
+  const kick=()=>{if(!raf&&active)raf=requestAnimationFrame(loop)};
+  const lgi=new Image;lgi.onload=()=>{logo=lgi;if(mode<0)home();draw()};lgi.src='logom.png';
+  if(!reduce&&matchMedia('(hover:hover)').matches)addEventListener('pointermove',e=>{tg.mx=(e.clientX/innerWidth-.5)*.16;tg.my=(e.clientY/innerHeight-.5)*.08;kick()},{passive:true});
+  const near=b=>b+TAU*Math.round((cur.ry-b)/TAU);
+  return{
+    spin(on){spin=on;if(on){mode=-1;home();portM.opacity=0;shM.opacity=0;lensM.emissiveIntensity=0;Object.assign(tg,{rx:.14,s:1,px:0,py:0})}kick()},
+    mode(m){spin=false;mode=m;mt=performance.now();const p=POSES[m];tg.ry=near(p.ry);Object.assign(tg,{rx:p.rx,s:p.s,px:p.px,py:p.py});if(reduce){Object.assign(cur,tg);SCREENS[m](3);stex.needsUpdate=true;draw();return}kick()},
+    on(v){active=v;if(v)kick()},
+    to(){},
+    size(){const el=phoneEl.parentNode,w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cam.aspect=w/h;const t=Math.tan(cam.fov*Math.PI/360);cam.position.z=Math.max(H/.78/(2*t),W*1.6/(2*t*cam.aspect));cam.updateProjectionMatrix();draw()}
+  };
+})();
+
+/* casos antes/depois */
+const cases=[
+ ['i12-antes-ia','i12-depois-ia','iPhone 12','Tela, tampa traseira e vidro da câmera',1],
+ ['i13-antes-ia','i13-depois-ia','iPhone 13 Pro','Tampa traseira e bateria',1],
+ ['moto-antes-ia','moto-depois-ia','Motorola Moto G8','Troca de tela',1]
+];
+document.getElementById('cases').innerHTML=cases.map(([a,d,t,s],i)=>`<figure class="rv" style="--d:${i*.12}s"><div class="ba"><img src="${a}.jpg" alt="${t} antes do conserto"><img class="aft" src="${d}.jpg" alt="${t} depois do conserto"><span class="tag cap t1">Antes</span><span class="tag cap t2">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois, ${t}"><span class="bar"><span class="knob"></span></span></div><figcaption>${t}<span>${s}</span></figcaption></figure>`).join('');
+/* antes e depois: a linha corre sozinha até a pessoa pegar o botão do centro */
+const bas=[...document.querySelectorAll('.ba')];
+const setP=(ba,v)=>{v=Math.max(0,Math.min(100,v));ba.style.setProperty('--p',v+'%');ba.querySelector('input').value=v};
+const stopAuto=ba=>{ba.classList.remove('auto');ba.dataset.user=1};
+bas.forEach((ba,i)=>{
+  if(!reduce)ba.classList.add('auto');
+  const inp=ba.querySelector('input'),kn=ba.querySelector('.knob');
+  inp.addEventListener('input',()=>{stopAuto(ba);setP(ba,+inp.value)});
+  const mv=e=>{const r=ba.getBoundingClientRect();setP(ba,(e.clientX-r.left)/r.width*100)};
+  kn.addEventListener('pointerdown',e=>{e.preventDefault();stopAuto(ba);ba.classList.add('drag');kn.setPointerCapture(e.pointerId);mv(e)});
+  kn.addEventListener('pointermove',e=>{if(ba.classList.contains('drag'))mv(e)});
+  const up=()=>ba.classList.remove('drag');kn.addEventListener('pointerup',up);kn.addEventListener('pointercancel',up);
+});
+const baSeen=new Set();let baRaf=0;
+const sweep=now=>{baRaf=0;baSeen.forEach(ba=>{if(ba.dataset.user)return;const i=bas.indexOf(ba);setP(ba,50+34*Math.sin(now/1000*1.05+i*1.3))});if(baSeen.size)baRaf=requestAnimationFrame(sweep)};
+const baObs=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?baSeen.add(e.target):baSeen.delete(e.target));if(baSeen.size&&!baRaf&&!reduce)baRaf=requestAnimationFrame(sweep)},{threshold:.2});
+bas.forEach(b=>baObs.observe(b));
+
+/* diferenciais */
+const feats=[
+ ['entrega-ia','Vamos<br><em class="shine">até você</em>','Em Natal e região, a gente busca o aparelho onde você estiver e devolve consertado. Você não precisa sair de casa nem do trabalho.'],
+ ['bancada-aberta-ia','Conserto<br><em class="shine">em até 24h</em>','Reparos comuns, como tela e bateria, ficam prontos em até 24 horas. O prazo de cada caso vem junto com o orçamento.'],
+ ['garantia-ia','Garantia<br><em class="shine">no serviço</em>','Todo conserto sai com garantia sobre a peça trocada e o serviço feito. O prazo da garantia vem escrito no orçamento.'],
+ ['chat','Orçamento<br><em class="shine">pelo WhatsApp</em>','Mande o modelo e uma foto do defeito. Você recebe o valor antes de qualquer coisa ser feita.']
+];
+const chat=[['me','Oi! Trinquei a tela do meu iPhone 12. Quanto fica para trocar?'],['us','Oi! Me manda uma foto do aparelho, por favor?'],['me','<img src="i12-antes-ia.jpg" alt="Foto do aparelho com o vidro trincado">'],['us','Recebi. Já te mando o valor e o prazo, com garantia.'],['us','Fechando, a gente busca o aparelho em Natal e devolve consertado.'],['me','Fechado! Pode buscar hoje?']];
+document.getElementById('fpic').innerHTML=feats.map(f=>f[0]==='chat'?`<div class="chat"><header><img src="x-a.png" alt=""><span><b>Xavier iPhones</b><small>online</small></span></header><div class="msgs">${chat.map((m,i)=>`<p class="${m[0]}" style="--i:${i}">${m[1]}</p>`).join('')}</div></div>`:`<img src="${f[0]}.jpg" alt="">`).join('');
+document.getElementById('ftxt').innerHTML=feats.map((f,i)=>`<article><div class="steps">${feats.map((g,j)=>`<button type="button" data-k="${j}" class="${j<i?'f':j===i?'now':''}" aria-label="Ver ${g[1].replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()}"></button>`).join('')}<span class="cap">0${i+1} — 0${feats.length}</span></div><h3>${f[1]}</h3><p>${f[2]}</p></article>`).join('');
+
+/* acessórios */
+const prods=[
+ ['carregador','Carregador USB-C 25W','Fonte com cabo USB-C, Lehmox','69,90'],
+ ['pb10','Powerbank 10.000 mAh','Com cabos embutidos, α\'Gold BTE-18','109,90'],
+ ['pb20','Powerbank 20.000 mAh','Com cabos embutidos e visor, α\'Gold BTE-30','139,90'],
+ ['fone','Fone Bluetooth','Bluetooth 5.0 com estojo carregador, α\'Gold','89,90']
+];
+const rail=document.getElementById('rail');
+rail.innerHTML=prods.map(p=>`<article class="card"><img src="${p[0]}-ia.jpg" alt="${p[1]}"><div><h3>${p[1]}</h3><small>${p[2]}</small><span class="pr" aria-label="R$ ${p[3]}"><small>R$</small>${p[3].split(',')[0]}<sup>,${p[3].split(',')[1]}</sup></span><a href="${wa('Olá! Quero o '+p[1]+' (R$ '+p[3]+'). Meu CEP é: ')}" target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></article>`).join('');
+rail.classList.add('rv');
+const step=d=>rail.scrollBy({left:d*(rail.querySelector('.card').offsetWidth+18),behavior:'smooth'});
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+
+/* rolagem */
+const topo=document.getElementById('topo'),pecas=document.getElementById('pecas'),word=document.getElementById('word'),wordSec=word.closest('.word'),dif=document.getElementById('diferenciais');
+const li=[...document.querySelectorAll('#parts li')],fi=[...document.getElementById('fpic').children],fa=[...document.querySelectorAll('#ftxt article')];
+const prog=el=>{const r=el.getBoundingClientRect();return Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))};
+let where='hero';
+/* diferenciais: trocam devagar e sozinhos; os traços escolhem um */
+const FDUR=5600;let fk=0,ft=0,fhold=0,fin=false;
+dif.style.setProperty('--fdur',FDUR+'ms');
+const fshow=k=>{fk=k;fi.forEach((e,i)=>e.classList.toggle('on',i===k));fa.forEach((e,i)=>e.classList.toggle('on',i===k))};
+const fnext=()=>{clearTimeout(ft);if(!fin||reduce)return;ft=setTimeout(()=>{fshow((fk+1)%feats.length);fnext()},Date.now()<fhold?fhold-Date.now():FDUR)};
+dif.addEventListener('click',e=>{const b=e.target.closest('.steps button');if(!b)return;fhold=Date.now()+12000;fshow(+b.dataset.k);fnext()});
+fshow(0);
+new IntersectionObserver(es=>es.forEach(e=>{fin=e.isIntersecting;if(fin)fnext();else clearTimeout(ft)}),{threshold:.35}).observe(dif);
+const wcue=document.querySelector('.wcue');
+const nav=document.getElementById('nav');
+/* serviços: trocam sozinhos; clique escolhe e pausa um pouco */
+const DUR=3600;let cur=0,timer=0,hold=0,inView=false;
+const show=i=>{cur=i;li.forEach((e,k)=>{e.classList.toggle('on',k===i);e.firstElementChild.setAttribute('aria-pressed',k===i)});P.mode(i)};
+const schedule=()=>{clearTimeout(timer);if(!inView||reduce)return;timer=setTimeout(()=>{show((cur+1)%li.length);schedule()},Date.now()<hold?hold-Date.now():DUR)};
+li.forEach((e,i)=>e.firstElementChild.addEventListener('click',()=>{hold=Date.now()+9000;show(i);schedule()}));
+document.getElementById('pecas').style.setProperty('--dur',DUR+'ms');
+function frame(){
+  const pr=pecas.getBoundingClientRect(),tr=topo.getBoundingClientRect();
+  const want=pr.top<innerHeight*.55&&pr.bottom>innerHeight*.45?'pecas':tr.bottom>innerHeight*.25?'hero':'off';
+  if(want!==where){
+    if(want==='pecas'){slot2.appendChild(phoneEl);P.size();P.on(true);inView=true;show(cur);schedule()}
+    else{inView=false;clearTimeout(timer);if(want==='hero'){stage.appendChild(phoneEl);P.size();P.on(true);P.spin(true)}else P.on(false)}
+    where=want}
+  nav.classList.toggle('solid',scrollY>24);
+  const w=prog(wordSec);
+  if(!reduce){word.style.transform=`translateX(${30-w*60}%)`;word.style.filter=`blur(${Math.abs(.5-w)*28}px)`}
+  wcue.style.opacity=w>.8?0:1;
+}
+let tick=false;
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{frame();tick=false})}},{passive:true});
+addEventListener('resize',()=>{P.size();frame()});
+P.size();P.spin(true);frame();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+}
+</script>
+</body>
+</html>
