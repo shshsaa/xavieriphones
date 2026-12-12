@@ -153,6 +153,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
 #diferenciais{position:relative}
 .feat{position:relative;min-height:min(100vh,860px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,6vw,96px);align-items:center;max-width:1240px;margin:0 auto;padding:110px 20px 100px}
 .feat .pic{position:relative;height:min(72vh,640px);border-radius:24px;overflow:hidden;background:var(--bg2)}
+.feat .pic,.feat .txt{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
 .feat .pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff1a;pointer-events:none}
 .feat .pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .7s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
 .feat .pic>img.on{opacity:1;transform:none}
@@ -506,7 +507,11 @@ const FDUR=5600;let fk=0,ft=0,fhold=0,fin=false;
 dif.style.setProperty('--fdur',FDUR+'ms');
 const fshow=k=>{fk=k;fi.forEach((e,i)=>e.classList.toggle('on',i===k));fa.forEach((e,i)=>e.classList.toggle('on',i===k))};
 const fnext=()=>{clearTimeout(ft);if(!fin||reduce)return;ft=setTimeout(()=>{fshow((fk+1)%feats.length);fnext()},Date.now()<fhold?fhold-Date.now():FDUR)};
-dif.addEventListener('click',e=>{const b=e.target.closest('.steps button');if(!b)return;fhold=Date.now()+12000;fshow(+b.dataset.k);fnext()});
+const fgo=k=>{fhold=0;fshow((k+feats.length)%feats.length);fnext()};
+dif.addEventListener('click',e=>{const b=e.target.closest('.steps button');if(b){fgo(+b.dataset.k);return}
+  if(e.target.closest('a,button'))return;const area=e.target.closest('.feat .pic,.feat .txt');if(!area)return;
+  /* como nos stories: toque na esquerda da foto volta, no resto avança */
+  const r=document.getElementById('fpic').getBoundingClientRect();const back=area.id==='fpic'&&e.clientX<r.left+r.width*.3;fgo(fk+(back?-1:1))});
 fshow(0);
 new IntersectionObserver(es=>es.forEach(e=>{fin=e.isIntersecting;if(fin)fnext();else clearTimeout(ft)}),{threshold:.35}).observe(dif);
 const nav=document.getElementById('nav');
