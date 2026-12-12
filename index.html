@@ -53,6 +53,11 @@ nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
 
 <style>
 #topo{position:relative}
+/* transições entre seções: fio prateado que some nas pontas + brilho suave */
+.sec-line{position:relative}
+.sec-line::before{content:"";position:absolute;top:0;left:50%;width:min(1100px,88vw);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,#fff0,#ffffff2e 30%,#ffffff4d 50%,#ffffff2e 70%,#fff0);pointer-events:none;z-index:1}
+.sec-line::after{content:"";position:absolute;top:0;left:50%;width:min(900px,100vw);height:220px;transform:translateX(-50%);background:radial-gradient(ellipse 50% 100% at 50% 0,#ffffff0d,#fff0 70%);pointer-events:none}
+
 .hero{position:relative;height:100vh;min-height:560px;display:grid;place-items:center;overflow:hidden}
 .hero h1{position:absolute;z-index:2;top:12vh;left:0;right:0;text-align:center;font-size:clamp(44px,8.4vw,112px);line-height:.96;letter-spacing:-.04em;padding:0 16px}
 .hero .sub{position:absolute;bottom:26px;left:0;right:0;margin:0;padding:0 20px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
@@ -96,7 +101,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
 .parts .hint{margin:14px 0 0;color:var(--mute);font-size:13px;border:0}
 .parts .hint::before{display:none}
 </style>
-<section id="pecas" aria-labelledby="t-pecas">
+<section id="pecas" class="sec-line" aria-labelledby="t-pecas">
   <div class="pin">
     <header>
       <h2 id="t-pecas">Cada peça,<br><em class="shine">no lugar certo.</em></h2>
@@ -115,7 +120,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
 </section>
 
 <style>
-#casos{padding:24px 0 130px}
+#casos{padding:72px 0 96px}
 #casos .lead{margin-bottom:44px;max-width:50ch}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
 .ba{position:relative;aspect-ratio:1;border-radius:22px;overflow:hidden;background:var(--bg2);touch-action:pan-y;user-select:none}
@@ -136,7 +141,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
 .cases figcaption{margin-top:16px;font:500 17px/1.3 var(--disp);letter-spacing:-.012em}
 .cases figcaption span{display:block;color:var(--mute);font:400 14.5px/1.5 Inter,sans-serif;letter-spacing:0;margin-top:2px}
 </style>
-<section id="casos" aria-labelledby="t-casos">
+<section id="casos" class="sec-line" aria-labelledby="t-casos">
   <div class="wrap">
     <h2 id="t-casos" class="rv">Arraste e veja<br><em class="shine">a diferença.</em></h2>
     <p class="lead rv" style="--d:.1s">Consertos reais, feitos na nossa bancada. A linha corre sozinha; para comparar no seu ritmo, arraste o botão do centro.</p>
@@ -146,7 +151,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
 
 <style>
 #diferenciais{position:relative}
-.feat{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,6vw,96px);align-items:center;max-width:1240px;margin:0 auto;padding:80px 20px 40px}
+.feat{position:relative;min-height:min(100vh,860px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,6vw,96px);align-items:center;max-width:1240px;margin:0 auto;padding:110px 20px 100px}
 .feat .pic{position:relative;height:min(72vh,640px);border-radius:24px;overflow:hidden;background:var(--bg2)}
 .feat .pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff1a;pointer-events:none}
 .feat .pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .7s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
@@ -177,7 +182,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:13.5px}
 .feat article p{color:var(--soft);font-size:17.5px;max-width:40ch;margin:26px 0 0}
 @media(max-width:820px){.feat{grid-template-columns:1fr;grid-template-rows:50vh 1fr;padding-top:72px;gap:22px}.feat .pic{height:100%}.feat .txt{min-height:0;height:100%}.steps{margin-bottom:20px}.feat article p{font-size:16px;margin-top:16px}.chat header{padding:10px 14px}.msgs{padding:12px;gap:6px}.msgs p{font-size:13.5px;padding:7px 11px}.msgs p:nth-child(5){display:none}.msgs p img{width:104px;height:66px;margin:-2px -5px}}
 </style>
-<section id="diferenciais" aria-label="Por que a Xavier">
+<section id="diferenciais" class="sec-line" aria-label="Por que a Xavier">
   <div class="feat">
     <div class="pic" id="fpic"></div>
     <div class="txt" id="ftxt"></div>
