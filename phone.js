@@ -188,7 +188,7 @@ window.XPhone = function (canvas, opt) {
   const EXPL = { screen: 7.2, face: 4.3, battery: 3.9, board: 2.1, port: 3.4, cams: -2.2, back: -5.2, lens: -2 };
   const cur = { ry: -2.4, rx: .14, s: .92, px: 0, py: 0, mx: 0, my: 0 }, tg = { ry: -.42, rx: .14, s: 1, px: 0, py: 0, mx: 0, my: 0 };
   const zc = Object.assign({ book: 0, cable: -9 }, REST), zt = Object.assign({}, zc);
-  let raf = 0, last = 0, active = true, mode = 'hero', srv = -1, t0 = 0, opened = false, spin = true, still = !!opt.still, vel = 0, dragging = false, intro = 0, primeira = true, nasce = 2.6;
+  let raf = 0, last = 0, active = true, mode = 'hero', srv = -1, t0 = 0, opened = false, spin = true, still = !!opt.still, vel = 0, dragging = false, intro = 0, primeira = true, nasce = 2.6, leve = false, soma = 0, quadros = 0;
   const near = b => b + TAU * Math.round((cur.ry - b) / TAU);
   const pose = p => { tg.ry = near(p.ry); tg.rx = p.rx; tg.s = p.s; tg.px = p.px; tg.py = p.py; };
   /* no topo o quadro é maior que o aparelho: fechado ele fica embaixo do título, aberto ocupa tudo */
@@ -203,7 +203,10 @@ window.XPhone = function (canvas, opt) {
   };
   const loop = now => {
     raf = 0; if (!active) return;
-    const dt = Math.min(.05, (now - last) / 1000 || .016); last = now; let mv = 0;
+    /* o relógio do quadro pode vir atrasado em relação ao de kick(): nunca deixa o tempo andar para trás */
+    const bruto = (now - last) / 1000, dt = Math.max(0, Math.min(.1, bruto)); last = Math.max(last, now); let mv = 0;
+    /* aparelho fraco: se a média dos quadros passar de 30 ms, baixa a resolução uma vez */
+    if (bruto > 0 && bruto < .5 && !leve) { soma += bruto; if (++quadros === 45) { if (soma / 45 > .03) { leve = true; r.setPixelRatio(1); r.setSize(canvas.clientWidth, canvas.clientHeight, false); } soma = quadros = 0; } }
     if (mode === 'hero') { if (opened) Object.assign(zt, EXPL); else Object.assign(zt, REST); zt.book = 0; zt.cable = -9;
       if (!opened && !dragging) { if (Math.abs(vel) > .02) { cur.ry += vel * dt; vel *= Math.exp(-dt * 1.6); } else if (spin && !still) cur.ry += .45 * dt * Math.min(1, intro += dt * .6); tg.ry = cur.ry; } }
     else { Object.assign(zt, REST); zt.book = 0; zt.cable = -9; const t = still ? 2.95 : (now - t0) / 1000; calm(); SERV[srv].run(Math.min(t, D + .4), zt); }
