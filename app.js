@@ -26,8 +26,11 @@ function legenda() {
   }
 }
 const liga3D = async () => {
-  try { await js('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'); await js('phone.js'); P = window.XPhone(canvas, { still: calmo, onFrame: a => a && legenda() }); } catch (e) { P = null; }
-  if (!P) { abrir.hidden = true; return; }
+  /* internet lenta: mostra a foto do aparelho e, quando o 3D chega, ele já vem montado */
+  let tardou = false; const espera = setTimeout(() => { tardou = true; root.classList.add('espera'); }, 1200);
+  try { await js('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'); await js('phone.js'); P = window.XPhone(canvas, { still: calmo, montado: tardou, onFrame: a => a && legenda() }); } catch (e) { P = null; }
+  clearTimeout(espera);
+  if (!P) { root.classList.add('sem3d'); abrir.hidden = true; return; }
   root.classList.add('gl'); P.size(); lugar(true);
   if (location.hash === '#aberto') abre(true);
 };

@@ -226,6 +226,7 @@ window.XPhone = function (canvas, opt) {
   const v = new T.Vector3();
   home(); Object.assign(zc, EXPL); zc.book = 0; zc.cable = -9; /* começa desmontado e se junta */
   if (still) { Object.assign(zc, REST); cur.ry = tg.ry = -.5; }
+  else if (opt.montado) { Object.assign(zc, REST); cur.ry = tg.ry = 2.65; }
 
   return {
     D,
