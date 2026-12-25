@@ -28,7 +28,7 @@ function legenda() {
 const liga3D = async () => {
   /* internet lenta: mostra a foto do aparelho e, quando o 3D chega, ele já vem montado */
   let tardou = false; const espera = setTimeout(() => { tardou = true; root.classList.add('espera'); }, 1200);
-  try { await js('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'); await js('phone.js'); P = window.XPhone(canvas, { still: calmo, montado: tardou, onFrame: a => a && legenda() }); } catch (e) { P = null; }
+  try { await js('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'); await js('phone.js?v=251225b'); P = window.XPhone(canvas, { still: calmo, montado: tardou, onFrame: a => a && legenda() }); } catch (e) { P = null; }
   clearTimeout(espera);
   if (!P) { root.classList.add('sem3d'); abrir.hidden = true; return; }
   root.classList.add('gl'); P.size(); lugar(true);
@@ -78,6 +78,11 @@ const vistos = new Set(); let raf = 0;
 const varre = t => { raf = 0; if (calmo) return; vistos.forEach(b => { if (!b.dataset.user) setP(b, 50 + 34 * Math.sin(t / 1000 * 1.05 + bas.indexOf(b) * 1.3)); }); if (vistos.size) raf = requestAnimationFrame(varre); };
 const obsBa = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vistos.add(e.target) : vistos.delete(e.target)); if (vistos.size && !raf) raf = requestAnimationFrame(varre); }, { threshold: .2 });
 bas.forEach(b => obsBa.observe(b));
+/* no celular: os três consertos passam com o dedo ou pelos botões */
+{ const cs = $('#cases'), fg = $$('figure', cs), pb = $$('#pg button'), alvo = i => fg[i].offsetLeft - fg[0].offsetLeft;
+  const marca = () => { const fim = cs.scrollLeft >= cs.scrollWidth - cs.clientWidth - 4; let k = 0; fg.forEach((f, i) => { if (Math.abs(alvo(i) - cs.scrollLeft) < Math.abs(alvo(k) - cs.scrollLeft)) k = i; }); if (fim) k = fg.length - 1; pb.forEach((x, i) => x.setAttribute('aria-current', i === k)); };
+  cs.addEventListener('scroll', marca, { passive: true });
+  pb.forEach((x, i) => x.addEventListener('click', () => cs.scrollTo({ left: alvo(i), behavior: calmo ? 'auto' : 'smooth' }))); }
 
 /* ---------- diferenciais, como nos stories ---------- */
 const dif = $('#diferenciais'), fi = [...$('#fpic').children], fa = $$('#ftxt article'), st = $$('#steps button'), FD = 5600; let fk = 0, ft = 0, fin = false;

@@ -133,7 +133,7 @@ window.XPhone = function (canvas, opt) {
 
   /* traseira: vidro fosco, marca em metal, módulo e lentes */
   add('back', flat(W - .2, H - .2, R - .1), backM, 0, 0, -Z - .012, true);
-  const xtex = new T.TextureLoader().load('x-alfa.png', () => kick()), xcor = new T.TextureLoader().load('x-cor.png', () => kick()); xcor.encoding = T.sRGBEncoding;
+  const xtex = new T.TextureLoader().load('x-alfa.png?v=251225b', () => kick()), xcor = new T.TextureLoader().load('x-cor.png?v=251225b', () => kick()); xcor.encoding = T.sRGBEncoding;
   add('back', flat(W - .56, H - .56, R - .26), std({ color: 0x5d6068, metalness: .3, roughness: .5 }), 0, 0, -Z + .02);
   add('back', new T.PlaneGeometry(2.3, 2.3 * 250 / 444), std({ color: 0xffffff, map: xcor, metalness: .75, roughness: .34, emissive: 0xffffff, emissiveMap: xcor, emissiveIntensity: .42, alphaMap: xtex, transparent: true, depthWrite: false }), 0, -.4, -Z - .024, true);
   const shc = cv(256, 64), shg = shc.getContext('2d'), sgr = shg.createLinearGradient(0, 0, 256, 0); [[0, 0], [.42, 0], [.5, .55], [.58, 0], [1, 0]].forEach(([o, a]) => sgr.addColorStop(o, `rgba(255,255,255,${a})`)); shg.fillStyle = sgr; shg.fillRect(0, 0, 256, 64);
@@ -218,7 +218,7 @@ window.XPhone = function (canvas, opt) {
     if (!still && (mode !== 'hero' || (!opened && spin)) || mv || Math.abs(vel) > .02) raf = requestAnimationFrame(loop);
   };
   const kick = () => { if (!raf && active) { last = performance.now(); raf = requestAnimationFrame(loop); } };
-  const lgi = new Image; lgi.onload = () => { logo = lgi; if (mode === 'hero') home(); kick(); }; lgi.src = 'marca-tela.png';
+  const lgi = new Image; lgi.onload = () => { logo = lgi; if (mode === 'hero') home(); kick(); }; lgi.src = 'marca-tela.png?v=251225b';
   if (matchMedia('(hover:hover)').matches) addEventListener('pointermove', e => { if (still) return; tg.mx = (e.clientX / innerWidth - .5) * .16; tg.my = (e.clientY / innerHeight - .5) * .08; kick(); }, { passive: true });
 
   /* pontos de cada peça na tela, para as legendas da vista aberta */
