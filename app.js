@@ -61,7 +61,11 @@ li.forEach((e, i) => $('button', e).addEventListener('click', () => { hold = Dat
 show(0);
 
 /* ---------- antes e depois ---------- */
-const bas = $$('.ba'), setP = (b, v) => { v = Math.max(0, Math.min(100, v)); b.style.setProperty('--p', v + '%'); $('input', b).value = v; };
+const bas = $$('.ba'), setP = (b, v) => { v = Math.max(0, Math.min(100, v)); b.style.setProperty('--p', v + '%'); $('input', b).value = v;
+  /* a emenda entre as fotos tem a curva da marca, mais larga no meio e fina nas pontas */
+  const e = [], d = [], m = []; for (let i = 0; i <= 24; i++) { const y = i / 24, x = v + 17 * Math.cos(Math.PI * y), w = .12 + 1.35 * Math.sin(Math.PI * y) ** 1.5, Y = (y * 100).toFixed(2); e.push((x - w).toFixed(2) + ' ' + Y); d.unshift((x + w).toFixed(2) + ' ' + Y); m.push(x.toFixed(2) + '% ' + Y + '%'); }
+  b.lastFita.setAttribute('d', 'M' + e.concat(d).join('L') + 'Z'); $('.aft', b).style.clipPath = 'polygon(' + m.join(',') + ',110% 100%,110% 0%)'; };
+bas.forEach(b => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'fita'); s.setAttribute('viewBox', '0 0 100 100'); s.setAttribute('preserveAspectRatio', 'none'); s.setAttribute('aria-hidden', 'true'); b.lastFita = s.appendChild(document.createElementNS('http://www.w3.org/2000/svg', 'path')); $('.aft', b).after(s); b.classList.add('s'); setP(b, 50); });
 bas.forEach(b => {
   const inp = $('input', b), kn = $('.knob', b), meu = () => { b.dataset.user = 1; };
   inp.addEventListener('input', () => { meu(); setP(b, +inp.value); });
